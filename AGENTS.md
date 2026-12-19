@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Section colors come from tone classes (`tone-dark`, `tone-cream`, `tone-yellow` in `src/styles.css`) that re-point the semantic tokens; components use only semantic classes. Why: one palette change recolors every section.
+- Shared site pieces (header, footer, CTA button, FAQ, section shells) live in `src/components/site/`; the header and footer wrap `<Outlet />` in `__root.tsx`. Why: every page stays consistent.
+- The CTA is always `CtaButton`; never hand-write a link to `/book`. Why: label, look and destination must be identical everywhere.
